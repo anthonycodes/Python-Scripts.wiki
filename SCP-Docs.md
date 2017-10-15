@@ -8,7 +8,7 @@ I wouldn't recommend using this to store passwords or sensitive data, but if you
 In 0.3 and below:  
 `scp <string to encrypt>`  
 In 0.4 and above:  
-`scp <string to encrypt | filename> <optional: -f>`
+`scp [--help] [--file|--bytes] source [source...]`
   
 ## To-Do  
 * Accept input of files (could be used as a checksum)  
