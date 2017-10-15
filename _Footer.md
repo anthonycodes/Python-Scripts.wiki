@@ -1,0 +1,1 @@
+_All works by AnthonyCodes are licensed under the MIT license._
