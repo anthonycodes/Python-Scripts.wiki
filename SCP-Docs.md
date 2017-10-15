@@ -5,7 +5,10 @@ It delivers a realistic result, which is unique to every string.
 I wouldn't recommend using this to store passwords or sensitive data, but if you want to, go ahead.  
   
 ## Usage:  
+In 0.3 and below:  
 `scp <string to encrypt>`  
+In 0.4 and above:  
+`scp <-s|-f> <string | filename>`
   
 ## To-Do  
 * Accept input of files (could be used as a checksum)  
