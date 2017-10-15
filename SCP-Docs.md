@@ -7,6 +7,12 @@ I wouldn't recommend using this to store passwords or sensitive data, but if you
 ## Usage:  
 `scp <string to encrypt>`  
   
+## To-Do  
+* Accept input of files (could be used as a checksum)  
+* Make a brute-forcer (shh)  
+
+***
+
 ## Changelog:  
 ### 0.3  
 Fixed some bugs.  
