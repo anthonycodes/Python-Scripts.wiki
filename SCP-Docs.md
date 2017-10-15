@@ -11,7 +11,7 @@ In 0.4 and above:
 `scp [--help] [--file|--bytes] source [source...]`
   
 ## To-Do  
-* Accept input of files (could be used as a checksum)  
+* ~~Accept input of files (could be used as a checksum)~~  
 * Make a brute-forcer (shh)  
 
 ***
