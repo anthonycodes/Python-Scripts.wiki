@@ -13,6 +13,7 @@ Fixed some bugs.
 Cleaned some variables.  
 New hash origin generator source that's more reliable.  
 Verifier now hidden for security. Use the debug executable to reveal it.  
+Performance boost, the length of the string generally won't affect the timing.  
   
 ### 0.2.1  
 Bug fixes and improvements.  
