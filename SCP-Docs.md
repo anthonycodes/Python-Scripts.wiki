@@ -17,6 +17,17 @@ In 0.4 and above:
 ***
 
 ## Changelog:  
+### 0.4  
+* Instead of loading arguments from sys.argv it's now using the argparse module.  
+* Argparse = new arguments.  
+* There are now two optional arguments, --file and --byte.  
+* Relating to the note above, you can now hash files.  
+* So yeah you can compare them as it takes their raw data, and hashes that.  
+
+I also condensed some code.
+Threw out old code for new code.
+And code.
+  
 ### 0.3  
 Fixed some bugs.  
 Cleaned some variables.  
